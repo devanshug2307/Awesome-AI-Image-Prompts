@@ -1724,6 +1724,18 @@ A photorealistic image depicts a modern smartphone standing upright on a wooden 
 
 ---
 
+### 2.15. Print-ready café menu backdrop from a reference product photo
+
+For an authorized product photo. Use a portrait layout with room for manually typeset menu details. Check the generated product outline and label against the source before using the draft.
+
+```text
+Use the authorized reference photo of the café's product as the subject. Preserve the product shape, color, packaging proportions, and existing label position. Compose a portrait winter café menu background with the product in the lower half and an uninterrupted area in the upper right for type. Keep background objects subtle. Leave price, dates, and new branding out of the image so the café can confirm and typeset them later.
+```
+
+**Source:** [Chinese reference-photo delivery workflow](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-business-guide.mdx) by the Ace Data Cloud team. The prompt is an editable exercise; the guide's UI screenshots do not represent a generated result from this prompt.
+
+---
+
 ## 3. 🎭 Character Design
 
 > 32 curated AI image prompts for character design.
